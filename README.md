@@ -1,5 +1,4 @@
-platel
-======
+# platel
 
 Low level (**C** level) **PLAT**form introspection with **EL**isp.
 
@@ -34,6 +33,7 @@ You can do it manually, but that would limit how the module (read:
 package distribution system like `elpa`.
 
 Let's see what this entailed.
+
 
 ### Manual Build
 
@@ -184,8 +184,7 @@ Re-installing and even uninstalling `platel` may not work, unless you
 restart your Emacs first.
 
 
-Conclusion
-==========
+# Conclusion
 
 All in all, this exercise falls in the catogory of "let me just add a
 small feature to Emacs".  The result being the construction of several
@@ -197,4 +196,4 @@ if you are reading this, admit it!  You would have done the same.
 
 Enjoy
 
-Marco Antoniotti, Milan, Italy, (c) 2024-2025
+Marco Antoniotti, Milan, Italy, (c) 2024-2027
